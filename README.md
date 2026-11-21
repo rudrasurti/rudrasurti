@@ -14,12 +14,12 @@ I test software end to end: **web, mobile, desktop, API, performance and databas
 
 | Layer | Project | Stack | Live |
 |---|---|---|---|
-| API | [Robot-Framework-API-Automation](https://github.com/rudrasurti/Robot-Framework-API-Automation) | Robot Framework, RequestsLibrary, JSON Schema, Pabot | [Test report](https://rudrasurti.github.io/Robot-Framework-API-Automation/) |
 | UI + API | [Playwright-TypeScript-UI-API-Framework](https://github.com/rudrasurti/Playwright-TypeScript-UI-API-Framework) | Playwright, TypeScript, Page Objects, 3 browsers | [Report](https://rudrasurti.github.io/Playwright-TypeScript-UI-API-Framework/) |
 | Performance | [JMeter-Performance-Testing-Pipeline](https://github.com/rudrasurti/JMeter-Performance-Testing-Pipeline) | JMeter, p95 / error-rate gate, Jenkinsfile | [Dashboard](https://rudrasurti.github.io/JMeter-Performance-Testing-Pipeline/) |
 | Database | [database-testing-framework](https://github.com/rudrasurti/database-testing-framework) | pytest, PostgreSQL 15-17, ETL checks | |
 | Web | [Selenium-Java-POM-Framework](https://github.com/rudrasurti/Selenium-Java-POM-Framework) | Selenium, Java, TestNG, Page Objects | |
 | Mobile | [Appium-Java-POM-Framework](https://github.com/rudrasurti/Appium-Java-POM-Framework) | Appium, Java, Android & iOS | |
+| API | [Robot-Framework-API-Automation](https://github.com/rudrasurti/Robot-Framework-API-Automation) | Robot Framework, RequestsLibrary, JSON Schema, Pabot | [Test report](https://rudrasurti.github.io/Robot-Framework-API-Automation/) |
 | Desktop | [WinAppDriver-Desktop-Java-POM-Framework](https://github.com/rudrasurti/WinAppDriver-Desktop-Java-POM-Framework) | WinAppDriver, Java | |
 
 ## ⚙️ Tools for test teams
@@ -30,7 +30,7 @@ I test software end to end: **web, mobile, desktop, API, performance and databas
 
 ## 🛠️ Toolbox
 
-`Robot Framework` `Selenium` `Playwright` `Appium` `WinAppDriver` `RestAssured` `Postman` `JMeter` `pytest` `TestNG` `Java` `Python` `TypeScript` `SQL` `Docker` `GitHub Actions` `Jenkins` `WireMock` `Claude`
+`Playwright` `Selenium` `Appium` `Robot Framework` `WinAppDriver` `RestAssured` `Postman` `JMeter` `pytest` `TestNG` `Java` `Python` `TypeScript` `SQL` `Docker` `GitHub Actions` `Jenkins` `WireMock` `Claude`
 
 ## ✍️ Latest articles
 
