@@ -35,6 +35,7 @@ I test software end to end: **web, mobile, desktop, API, performance and databas
 
 ## ✍️ Latest articles
 
+- [Test the Database, Not Just the App: Pytest and PostgreSQL](https://medium.com/@rudrasurti98/test-the-database-not-just-the-app-pytest-and-postgresql-3ef21d7a13a9)
 - [Test Your API Without Starting a Server: Spring Boot and RestAssured](https://medium.com/@rudrasurti98/test-your-api-without-starting-a-server-spring-boot-and-restassured-f42e50a669a7)
 - [Mock Your API with WireMock and Docker Compose So Tests Never Wait on a Server](https://medium.com/@rudrasurti98/mock-your-api-with-wiremock-and-docker-compose-so-tests-never-wait-on-a-server-2f090fdf120c)
 - [Selenium Java: One Browser per Thread for Parallel Tests](https://medium.com/@rudrasurti98/selenium-java-one-browser-per-thread-for-parallel-tests-c7b5d71f8680)
